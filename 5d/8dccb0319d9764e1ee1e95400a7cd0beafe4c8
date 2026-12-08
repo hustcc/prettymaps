@@ -1,0 +1,22 @@
+.github/workflows/gh-pages.yml
+  s_d8d5b7a7b9ff6c::t_cded3511a0450a 9,33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5d8dccb0319d9764e1ee1e95400a7cd0beafe4c8",
+  "prompts": {},
+  "sessions": {
+    "s_d8d5b7a7b9ff6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253ef-f142-7912-91fc-4efd7a289e54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    }
+  },
+  "trace_turns": {
+    "t_cded3511a0450a": 6
+  }
+}
