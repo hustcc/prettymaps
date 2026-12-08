@@ -1,0 +1,22 @@
+package.json
+  s_f3258f7d614aec::t_b6e2b662b0e4a5 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "62dc3864504e0bb7a4cdfa55964b77fe8be03761",
+  "prompts": {},
+  "sessions": {
+    "s_f3258f7d614aec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2549e-1ea4-7263-939e-edca4ee76692",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    }
+  },
+  "trace_turns": {
+    "t_b6e2b662b0e4a5": 1
+  }
+}
