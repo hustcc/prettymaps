@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在线艺术地图生成器 | Pretty Maps</title>
+    <meta
+      name="description"
+      content="Pretty Maps 是基于 OpenStreetMap 的在线艺术地图生成器。搜索地名或输入经纬度，选择绘制范围、配色和画框，把道路、水域、绿地和建筑绘成地图插画并导出为 PNG。"
+    />
+    <meta name="robots" content="max-image-preview:large" />
+    <link rel="canonical" href="https://prettymaps.hust.cc/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="Pretty Maps" />
+    <meta property="og:url" content="https://prettymaps.hust.cc/" />
+    <meta property="og:title" content="在线艺术地图生成器 | Pretty Maps" />
+    <meta
+      property="og:description"
+      content="用 OpenStreetMap 数据制作地图插画。搜索地名或输入经纬度，选择配色和画框，导出 PNG。"
+    />
+    <meta property="og:image" content="https://prettymaps.hust.cc/map-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="750" />
+    <meta property="og:image:alt" content="Pretty Maps 制作的杭州武林广场圆形地图插画" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://prettymaps.hust.cc/#website",
+            "name": "Pretty Maps",
+            "alternateName": "PrettyMaps",
+            "url": "https://prettymaps.hust.cc/",
+            "inLanguage": "zh-CN"
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://prettymaps.hust.cc/#app",
+            "name": "Pretty Maps",
+            "url": "https://prettymaps.hust.cc/",
+            "isPartOf": { "@id": "https://prettymaps.hust.cc/#website" },
+            "inLanguage": "zh-CN",
+            "applicationCategory": "DesignApplication",
+            "browserRequirements": "需要启用 JavaScript",
+            "description": "Pretty Maps 是基于 OpenStreetMap 的在线艺术地图生成器。搜索地名或输入经纬度，选择绘制范围、配色和画框，把道路、水域、绿地和建筑绘成地图插画并导出为 PNG。",
+            "screenshot": "https://prettymaps.hust.cc/map-preview.jpg"
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-Bm6IL8wl.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D0PfnGcf.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="control-panel">
+        <header>
+          <p class="eyebrow">ANTV L7 × OPENSTREETMAP</p>
+          <h1>Pretty<br />Maps <span class="page-purpose">在线艺术地图生成器</span></h1>
+          <p class="intro">
+            搜索地名或输入经纬度，将 OpenStreetMap 的道路、水域、绿地和建筑绘成地图插画。调整范围、配色和画框，即可导出 PNG。
+          </p>
+        </header>
+
+        <div class="map-controls">
+          <form id="place-form" class="place-form" role="search">
+            <label for="place-query">地名</label>
+            <div class="place-field">
+              <input id="place-query" type="search" placeholder="如武林广场、西湖" autocomplete="off" required />
+              <button class="secondary-button" type="submit">搜索</button>
+            </div>
+            <p id="place-status" class="place-status" role="status"></p>
+            <ul id="place-results" class="place-results" aria-label="地名搜索结果" hidden></ul>
+          </form>
+
+          <form id="map-form" class="map-form">
+            <div class="radius-control">
+              <label for="radius">半径</label>
+              <output id="radius-value" for="radius" aria-hidden="true">600 米</output>
+              <input id="radius" name="radius" type="range" min="1" max="6000" step="1" value="600" aria-valuetext="600 米" />
+            </div>
+            <label>
+              地图样式
+              <select id="theme" name="theme">
+                <option value="paper">复古纸质</option>
+                <option value="ink">水墨青绿</option>
+                <option value="night">城市夜景</option>
+                <option value="blueprint">工程蓝图</option>
+                <option value="sunset">日落珊瑚</option>
+                <option value="desert">沙丘暖砂</option>
+                <option value="monochrome">黑白版画</option>
+              </select>
+            </label>
+            <label>
+              画框形状
+              <select id="shape" name="shape">
+                <option value="circle">圆形</option>
+                <option value="square">正方形</option>
+                <option value="rectangle">横向长方形（3∶2）</option>
+                <option value="portrait">竖向长方形（2∶3）</option>
+              </select>
+            </label>
+            <label class="caption-control">
+              地图标注
+              <input id="caption" name="caption" type="text" />
+            </label>
+            <button id="render-button" class="primary-button" type="submit">生成地图</button>
+            <button id="export-button" class="secondary-button" type="button" disabled>导出 PNG</button>
+            <details id="coordinate-fields" class="coordinate-fields">
+              <summary>手动输入经纬度</summary>
+              <div>
+                <label>
+                  经度
+                  <input id="longitude" name="longitude" type="number" min="-180" max="180" step="any" value="120.164" required />
+                </label>
+                <label>
+                  纬度
+                  <input id="latitude" name="latitude" type="number" min="-90" max="90" step="any" value="30.274" required />
+                </label>
+              </div>
+            </details>
+          </form>
+        </div>
+
+        <div class="status-block" aria-live="polite">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">等待生成</span>
+        </div>
+
+        <p class="license-note">
+          地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 贡献者</a>
+          · 由 <a href="https://github.com/antvis/L7">AntV L7</a> 渲染
+        </p>
+      </aside>
+
+      <section class="canvas-panel" aria-label="艺术地图预览">
+        <div class="map-frame">
+          <div id="map" class="map-canvas" data-shape="circle"></div>
+        </div>
+        <p class="map-hint">拖动探索 · 滚轮缩放 · 导出当前视图</p>
+      </section>
+    </main>
+
+  </body>
+</html>
+
