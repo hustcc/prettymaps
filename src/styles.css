@@ -77,6 +77,14 @@ h1 {
   line-height: 1.8;
 }
 
+.source-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #b9d990;
+  font-size: 12px;
+  text-underline-offset: 3px;
+}
+
 .map-controls {
   display: grid;
   gap: 18px;
