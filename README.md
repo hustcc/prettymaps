@@ -4,6 +4,8 @@ PrettyMaps is a browser-based tool in the AntV [L7 3.0](https://l7.antv.vision) 
 
 [Try PrettyMaps at prettymaps.hust.cc](https://prettymaps.hust.cc)
 
+[Try PrettyMaps at prettymaps.app.weavefox.cn](https://prettymaps.app.weavefox.cn)
+
 ![PrettyMaps interface showing a circular map of Wulin Square in Hangzhou](./docs/screenshot.png)
 
 ## Features
