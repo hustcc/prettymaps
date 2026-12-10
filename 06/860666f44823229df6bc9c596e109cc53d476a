@@ -1,0 +1,22 @@
+README.md
+  s_ea270df18ff6ff::t_60237dbe211be6 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "06860666f44823229df6bc9c596e109cc53d476a",
+  "prompts": {},
+  "sessions": {
+    "s_ea270df18ff6ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d97-dbda-7041-bb73-04604fcdecaf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    }
+  },
+  "trace_turns": {
+    "t_60237dbe211be6": 4
+  }
+}
