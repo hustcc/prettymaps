@@ -1,0 +1,19 @@
+.github/workflows/weavefox-pages.yml
+  s_ea270df18ff6ff::t_14bed0e246771a 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "39f63ad32a35bacbd2acf37f72da7e02f7b99976",
+  "prompts": {},
+  "sessions": {
+    "s_ea270df18ff6ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d97-dbda-7041-bb73-04604fcdecaf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    }
+  }
+}
